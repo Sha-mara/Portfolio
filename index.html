@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shamara Ritchie | Instructional Design Portfolio</title>
+  <meta name="description" content="Interactive microlearning projects by Shamara Ritchie (Rise 360, scenario-based learning, knowledge checks)." />
+
+  <style>
+    :root {
+      --bg: #0b0f17; --panel:#111826; --ink:#e5e7eb; --muted:#9ca3af; --accent:#60a5fa;
+      --ring: rgba(96,165,250,.35); --border: rgba(148,163,184,.2);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 800px at 20% -10%, #1e293b 0%, var(--bg) 55%), var(--bg);
+      color: var(--ink);
+    }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 28px; }
+    header { padding: 32px 0 8px; }
+    h1 { margin: 0 0 6px; font-size: clamp(26px,4vw,40px); font-weight: 800; }
+    .sub { margin: 0; color: var(--muted); font-size: clamp(14px,2vw,18px); }
+
+    .grid { display: grid; gap: 18px; margin-top: 28px; grid-template-columns: 1fr; }
+    @media (min-width: 720px){ .grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.25);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+      min-height: 220px;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(96,165,250,.45); box-shadow: 0 12px 28px rgba(2,6,23,.5); }
+    .card h3 { margin: 0 0 6px; font-size: 20px; }
+    .card p { margin: 8px 0 16px; color: var(--muted); }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .badge {
+      border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px;
+      font-size: 12px; color: #cbd5e1; background: rgba(17,24,39,.6);
+    }
+
+    .actions { display: flex; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-block; text-decoration: none; font-weight: 700; font-size: 14px;
+      background: var(--accent); color: #0b1220; padding: 10px 14px; border-radius: 10px;
+      box-shadow: 0 6px 16px rgba(96,165,250,.35);
+    }
+    .btn:focus { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+    footer { color: var(--muted); font-size: 13px; text-align: center; margin: 36px 0 12px; }
+    .contact { display:inline-block; margin-left: 8px; color: var(--ink); text-decoration:none; border:1px solid var(--border); border-radius:10px; padding:6px 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Shamara Ritchie</h1>
+      <p class="sub">Instructional Designer & eLearning Developer • Rise 360 • Scenario-based Learning • Microlearning</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="projects">
+        <h2 id="projects" style="position:absolute;left:-9999px;">Projects</h2>
+
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="card" aria-labelledby="p1">
+            <h3 id="p1">Giving Actionable Feedback: An Engaging Microlearning Module</h3>
+            <p>Interactive microlearning on effective workplace feedback (SBI + Feed-Forward). Built in Rise 360 with branching, knowledge checks, and clear learner navigation.</p>
+            <div class="badges">
+              <span class="badge">Rise 360</span>
+              <span class="badge">Scenario-based</span>
+              <span class="badge">Knowledge checks</span>
+              <span class="badge">Microlearning</span>
+            </div>
+            <div class="actions">
+              <a class="btn" href="https://sbi-feedback-course.netlify.app" target="_blank" rel="noopener noreferrer">Open course</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card" aria-labelledby="p2">
+            <h3 id="p2">Workplace Compliance: An Interactive eLearning Module</h3>
+            <p>Introductory compliance & integrity course showcasing scenario prompts and checks for understanding. Designed in Rise 360.</p>
+            <div class="badges">
+              <span class="badge">Rise 360</span>
+              <span class="badge">Scenario-based</span>
+              <span class="badge">Knowledge checks</span>
+              <span class="badge">Professional UX</span>
+            </div>
+            <div class="actions">
+              <a class="btn" href="https://workplace-compliance-course.netlify.app" target="_blank" rel="noopener noreferrer">Open course</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Shamara Ritchie
+      <a class="contact" href="mailto:shamara.alexice.ritchie@gmail.com">Contact</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
